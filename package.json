@@ -1,0 +1,99 @@
+{
+  "name": "@prathammahajan/csv-bulk-processor",
+  "version": "1.0.0",
+  "description": "Powerful, memory-efficient bulk data processing for CSV, Excel, and JSON files with streaming, validation, transformation, and performance monitoring",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo 'No build step required for JavaScript'"
+  },
+  "keywords": [
+    "csv",
+    "bulk-processor",
+    "data-processing",
+    "file-processing",
+    "streaming",
+    "validation",
+    "transformation",
+    "excel",
+    "json",
+    "etl",
+    "data-pipeline",
+    "memory-efficient",
+    "performance-monitoring",
+    "progress-tracking",
+    "error-handling",
+    "batch-processing",
+    "data-import",
+    "data-export",
+    "enterprise",
+    "production-ready"
+  ],
+  "author": {
+    "name": "Pratham Mahajan",
+    "email": "prathammahajan13@gmail.com",
+    "url": "https://github.com/prathammahajan13"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prathammahajan13/csv-bulk-processor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/prathammahajan13/csv-bulk-processor/issues"
+  },
+  "homepage": "https://github.com/prathammahajan13/csv-bulk-processor#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "cpu": [
+    "x64",
+    "arm64",
+    "ia32"
+  ],
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "xlsx": "^0.18.5",
+    "fast-csv": "^4.3.6",
+    "stream-json": "^1.8.0",
+    "joi": "^17.11.0",
+    "lodash": "^4.17.21",
+    "moment": "^2.29.4",
+    "winston": "^3.11.0",
+    "node-cron": "^3.0.3",
+    "axios": "^1.6.0"
+  },
+  "peerDependencies": {
+    "node": ">=14.0.0"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://buymeacoffee.com/mahajanprae"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "config": {
+    "defaultChunkSize": 1000,
+    "defaultMemoryLimit": "100MB"
+  },
+  "directories": {
+    "lib": "src"
+  },
+  "maintainers": [
+    {
+      "name": "Pratham Mahajan",
+      "email": "prathammahajan13@gmail.com"
+    }
+  ],
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
+}
